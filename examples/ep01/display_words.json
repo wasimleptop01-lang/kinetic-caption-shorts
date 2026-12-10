@@ -1,0 +1,752 @@
+[
+ {
+  "display": "Your",
+  "start": 0.0,
+  "end": 0.14,
+  "asr": "Your"
+ },
+ {
+  "display": "Facebook",
+  "start": 0.14,
+  "end": 0.58,
+  "asr": "Facebook"
+ },
+ {
+  "display": "account",
+  "start": 0.58,
+  "end": 1.0,
+  "asr": "account"
+ },
+ {
+  "display": "just",
+  "start": 1.0,
+  "end": 1.28,
+  "asr": "just"
+ },
+ {
+  "display": "got",
+  "start": 1.28,
+  "end": 1.54,
+  "asr": "got"
+ },
+ {
+  "display": "hacked.",
+  "start": 1.54,
+  "end": 1.92,
+  "asr": "hacked."
+ },
+ {
+  "display": "Do",
+  "start": 2.08,
+  "end": 2.16,
+  "asr": "Do"
+ },
+ {
+  "display": "not",
+  "start": 2.16,
+  "end": 2.3,
+  "asr": "not"
+ },
+ {
+  "display": "panic.",
+  "start": 2.3,
+  "end": 2.86,
+  "asr": "panic."
+ },
+ {
+  "display": "Do",
+  "start": 3.04,
+  "end": 3.14,
+  "asr": "Do"
+ },
+ {
+  "display": "these",
+  "start": 3.14,
+  "end": 3.42,
+  "asr": "these"
+ },
+ {
+  "display": "five",
+  "start": 3.42,
+  "end": 3.7,
+  "asr": "five"
+ },
+ {
+  "display": "things",
+  "start": 3.7,
+  "end": 4.24,
+  "asr": "things"
+ },
+ {
+  "display": "in",
+  "start": 4.24,
+  "end": 4.58,
+  "asr": "in"
+ },
+ {
+  "display": "the",
+  "start": 4.58,
+  "end": 4.72,
+  "asr": "the"
+ },
+ {
+  "display": "first",
+  "start": 4.72,
+  "end": 4.98,
+  "asr": "first"
+ },
+ {
+  "display": "ten",
+  "start": 4.98,
+  "end": 5.5,
+  "asr": "10"
+ },
+ {
+  "display": "minutes.",
+  "start": 5.5,
+  "end": 5.9,
+  "asr": "minutes."
+ },
+ {
+  "display": "Step",
+  "start": 6.36,
+  "end": 6.54,
+  "asr": "Step"
+ },
+ {
+  "display": "one.",
+  "start": 6.54,
+  "end": 6.92,
+  "asr": "one,"
+ },
+ {
+  "display": "Open",
+  "start": 7.08,
+  "end": 7.26,
+  "asr": "open"
+ },
+ {
+  "display": "facebook",
+  "start": 7.26,
+  "end": 7.58,
+  "asr": "this"
+ },
+ {
+  "display": "dot",
+  "start": 7.58,
+  "end": 8.56,
+  "asr": ".com."
+ },
+ {
+  "display": "com",
+  "start": 8.82,
+  "end": 8.96,
+  "asr": "It'll"
+ },
+ {
+  "display": "slash",
+  "start": 8.96,
+  "end": 9.02,
+  "asr": "all"
+ },
+ {
+  "display": "hacked,",
+  "start": 9.02,
+  "end": 9.44,
+  "asr": "act"
+ },
+ {
+  "display": "and",
+  "start": 9.44,
+  "end": 9.96,
+  "asr": "and"
+ },
+ {
+  "display": "report",
+  "start": 9.96,
+  "end": 10.3,
+  "asr": "report"
+ },
+ {
+  "display": "that",
+  "start": 10.3,
+  "end": 10.6,
+  "asr": "that"
+ },
+ {
+  "display": "your",
+  "start": 10.6,
+  "end": 10.78,
+  "asr": "your"
+ },
+ {
+  "display": "account",
+  "start": 10.78,
+  "end": 11.2,
+  "asr": "account"
+ },
+ {
+  "display": "is",
+  "start": 11.2,
+  "end": 11.54,
+  "asr": "is"
+ },
+ {
+  "display": "compromised.",
+  "start": 11.54,
+  "end": 12.12,
+  "asr": "compromised."
+ },
+ {
+  "display": "Step",
+  "start": 12.64,
+  "end": 12.84,
+  "asr": "Step"
+ },
+ {
+  "display": "two.",
+  "start": 12.84,
+  "end": 13.28,
+  "asr": "two,"
+ },
+ {
+  "display": "Change",
+  "start": 13.66,
+  "end": 13.96,
+  "asr": "change"
+ },
+ {
+  "display": "your",
+  "start": 13.96,
+  "end": 14.22,
+  "asr": "your"
+ },
+ {
+  "display": "password",
+  "start": 14.22,
+  "end": 14.74,
+  "asr": "password"
+ },
+ {
+  "display": "to",
+  "start": 14.74,
+  "end": 15.22,
+  "asr": "to"
+ },
+ {
+  "display": "a",
+  "start": 15.22,
+  "end": 15.36,
+  "asr": "a"
+ },
+ {
+  "display": "strong",
+  "start": 15.36,
+  "end": 15.74,
+  "asr": "strong"
+ },
+ {
+  "display": "new",
+  "start": 15.74,
+  "end": 16.12,
+  "asr": "new"
+ },
+ {
+  "display": "one,",
+  "start": 16.12,
+  "end": 16.58,
+  "asr": "one"
+ },
+ {
+  "display": "and",
+  "start": 16.58,
+  "end": 17.04,
+  "asr": "and"
+ },
+ {
+  "display": "log",
+  "start": 17.04,
+  "end": 17.34,
+  "asr": "log"
+ },
+ {
+  "display": "out",
+  "start": 17.34,
+  "end": 17.72,
+  "asr": "out"
+ },
+ {
+  "display": "of",
+  "start": 17.72,
+  "end": 17.88,
+  "asr": "of"
+ },
+ {
+  "display": "every",
+  "start": 17.88,
+  "end": 18.22,
+  "asr": "every"
+ },
+ {
+  "display": "device.",
+  "start": 18.22,
+  "end": 18.66,
+  "asr": "device."
+ },
+ {
+  "display": "Step",
+  "start": 19.08,
+  "end": 19.34,
+  "asr": "Step"
+ },
+ {
+  "display": "three.",
+  "start": 19.34,
+  "end": 19.94,
+  "asr": "three,"
+ },
+ {
+  "display": "Turn",
+  "start": 20.08,
+  "end": 20.22,
+  "asr": "turn"
+ },
+ {
+  "display": "on",
+  "start": 20.22,
+  "end": 20.52,
+  "asr": "on"
+ },
+ {
+  "display": "two-factor",
+  "start": 20.52,
+  "end": 21.3,
+  "asr": "two factor"
+ },
+ {
+  "display": "authentication,",
+  "start": 21.3,
+  "end": 22.16,
+  "asr": "authentication."
+ },
+ {
+  "display": "so",
+  "start": 22.9,
+  "end": 23.12,
+  "asr": "So"
+ },
+ {
+  "display": "every",
+  "start": 23.12,
+  "end": 23.5,
+  "asr": "every"
+ },
+ {
+  "display": "login",
+  "start": 23.5,
+  "end": 24.06,
+  "asr": "log in"
+ },
+ {
+  "display": "needs",
+  "start": 24.06,
+  "end": 24.44,
+  "asr": "needs"
+ },
+ {
+  "display": "a",
+  "start": 24.44,
+  "end": 24.6,
+  "asr": "a"
+ },
+ {
+  "display": "code",
+  "start": 24.6,
+  "end": 24.88,
+  "asr": "code"
+ },
+ {
+  "display": "from",
+  "start": 24.88,
+  "end": 25.14,
+  "asr": "from"
+ },
+ {
+  "display": "your",
+  "start": 25.14,
+  "end": 25.32,
+  "asr": "your"
+ },
+ {
+  "display": "phone.",
+  "start": 25.32,
+  "end": 25.68,
+  "asr": "phone."
+ },
+ {
+  "display": "Step",
+  "start": 25.98,
+  "end": 26.2,
+  "asr": "Step"
+ },
+ {
+  "display": "four.",
+  "start": 26.2,
+  "end": 26.72,
+  "asr": "four,"
+ },
+ {
+  "display": "Check",
+  "start": 26.96,
+  "end": 27.14,
+  "asr": "check"
+ },
+ {
+  "display": "the",
+  "start": 27.14,
+  "end": 27.36,
+  "asr": "the"
+ },
+ {
+  "display": "email",
+  "start": 27.36,
+  "end": 27.72,
+  "asr": "email"
+ },
+ {
+  "display": "and",
+  "start": 27.72,
+  "end": 28.18,
+  "asr": "and"
+ },
+ {
+  "display": "phone",
+  "start": 28.18,
+  "end": 28.48,
+  "asr": "phone"
+ },
+ {
+  "display": "number",
+  "start": 28.48,
+  "end": 28.86,
+  "asr": "number"
+ },
+ {
+  "display": "in",
+  "start": 28.86,
+  "end": 29.08,
+  "asr": "in"
+ },
+ {
+  "display": "your",
+  "start": 29.08,
+  "end": 29.26,
+  "asr": "your"
+ },
+ {
+  "display": "settings.",
+  "start": 29.26,
+  "end": 29.76,
+  "asr": "settings."
+ },
+ {
+  "display": "Remove",
+  "start": 30.02,
+  "end": 30.24,
+  "asr": "Remove"
+ },
+ {
+  "display": "anything",
+  "start": 30.24,
+  "end": 30.96,
+  "asr": "anything"
+ },
+ {
+  "display": "that",
+  "start": 30.96,
+  "end": 31.2,
+  "asr": "that"
+ },
+ {
+  "display": "is",
+  "start": 31.2,
+  "end": 31.4,
+  "asr": "is"
+ },
+ {
+  "display": "not",
+  "start": 31.4,
+  "end": 31.64,
+  "asr": "not"
+ },
+ {
+  "display": "yours.",
+  "start": 31.64,
+  "end": 32.06,
+  "asr": "yours."
+ },
+ {
+  "display": "Step",
+  "start": 32.38,
+  "end": 32.6,
+  "asr": "Step"
+ },
+ {
+  "display": "five.",
+  "start": 32.6,
+  "end": 33.14,
+  "asr": "five,"
+ },
+ {
+  "display": "Post",
+  "start": 33.42,
+  "end": 33.72,
+  "asr": "host"
+ },
+ {
+  "display": "a",
+  "start": 33.72,
+  "end": 33.82,
+  "asr": "a"
+ },
+ {
+  "display": "warning",
+  "start": 33.82,
+  "end": 34.1,
+  "asr": "warning"
+ },
+ {
+  "display": "to",
+  "start": 34.1,
+  "end": 34.32,
+  "asr": "to"
+ },
+ {
+  "display": "your",
+  "start": 34.32,
+  "end": 34.52,
+  "asr": "your"
+ },
+ {
+  "display": "friends,",
+  "start": 34.52,
+  "end": 35.04,
+  "asr": "friends"
+ },
+ {
+  "display": "because",
+  "start": 35.04,
+  "end": 35.64,
+  "asr": "because"
+ },
+ {
+  "display": "the",
+  "start": 35.64,
+  "end": 35.98,
+  "asr": "the"
+ },
+ {
+  "display": "hacker",
+  "start": 35.98,
+  "end": 36.36,
+  "asr": "hacker"
+ },
+ {
+  "display": "may",
+  "start": 36.36,
+  "end": 36.6,
+  "asr": "may"
+ },
+ {
+  "display": "message",
+  "start": 36.6,
+  "end": 36.96,
+  "asr": "message"
+ },
+ {
+  "display": "them",
+  "start": 36.96,
+  "end": 37.26,
+  "asr": "them"
+ },
+ {
+  "display": "pretending",
+  "start": 37.26,
+  "end": 37.74,
+  "asr": "pretending"
+ },
+ {
+  "display": "to",
+  "start": 37.74,
+  "end": 38.1,
+  "asr": "to"
+ },
+ {
+  "display": "be",
+  "start": 38.1,
+  "end": 38.28,
+  "asr": "be"
+ },
+ {
+  "display": "you.",
+  "start": 38.28,
+  "end": 38.48,
+  "asr": "you."
+ },
+ {
+  "display": "Follow",
+  "start": 38.62,
+  "end": 38.92,
+  "asr": "Follow"
+ },
+ {
+  "display": "this",
+  "start": 38.92,
+  "end": 39.24,
+  "asr": "this"
+ },
+ {
+  "display": "page",
+  "start": 39.24,
+  "end": 39.66,
+  "asr": "page"
+ },
+ {
+  "display": "for",
+  "start": 39.66,
+  "end": 39.88,
+  "asr": "for"
+ },
+ {
+  "display": "a",
+  "start": 39.88,
+  "end": 40.04,
+  "asr": "a"
+ },
+ {
+  "display": "simple",
+  "start": 40.04,
+  "end": 40.4,
+  "asr": "simple"
+ },
+ {
+  "display": "Facebook",
+  "start": 40.4,
+  "end": 40.9,
+  "asr": "Facebook"
+ },
+ {
+  "display": "fix",
+  "start": 40.9,
+  "end": 41.46,
+  "asr": "fix"
+ },
+ {
+  "display": "every",
+  "start": 41.46,
+  "end": 41.92,
+  "asr": "every"
+ },
+ {
+  "display": "week.",
+  "start": 41.92,
+  "end": 42.3,
+  "asr": "week"
+ },
+ {
+  "display": "And",
+  "start": 42.3,
+  "end": 42.56,
+  "asr": "and"
+ },
+ {
+  "display": "if",
+  "start": 42.56,
+  "end": 42.8,
+  "asr": "if"
+ },
+ {
+  "display": "you",
+  "start": 42.8,
+  "end": 42.94,
+  "asr": "you"
+ },
+ {
+  "display": "need",
+  "start": 42.94,
+  "end": 43.18,
+  "asr": "need"
+ },
+ {
+  "display": "help",
+  "start": 43.18,
+  "end": 43.5,
+  "asr": "help"
+ },
+ {
+  "display": "with",
+  "start": 43.5,
+  "end": 43.74,
+  "asr": "with"
+ },
+ {
+  "display": "Facebook,",
+  "start": 43.74,
+  "end": 44.32,
+  "asr": "Facebook,"
+ },
+ {
+  "display": "your",
+  "start": 44.84,
+  "end": 44.94,
+  "asr": "your"
+ },
+ {
+  "display": "page,",
+  "start": 44.94,
+  "end": 45.48,
+  "asr": "page,"
+ },
+ {
+  "display": "or",
+  "start": 45.78,
+  "end": 45.88,
+  "asr": "or"
+ },
+ {
+  "display": "your",
+  "start": 45.88,
+  "end": 46.08,
+  "asr": "your"
+ },
+ {
+  "display": "website,",
+  "start": 46.08,
+  "end": 46.62,
+  "asr": "website,"
+ },
+ {
+  "display": "message",
+  "start": 47.18,
+  "end": 47.52,
+  "asr": "message"
+ },
+ {
+  "display": "this",
+  "start": 47.52,
+  "end": 47.9,
+  "asr": "this"
+ },
+ {
+  "display": "page",
+  "start": 47.9,
+  "end": 48.36,
+  "asr": "page"
+ },
+ {
+  "display": "anytime.",
+  "start": 48.36,
+  "end": 48.98,
+  "asr": "in a time."
+ }
+]
